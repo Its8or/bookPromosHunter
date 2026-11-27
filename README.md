@@ -1,5 +1,8 @@
 # 📚 Radar de Livros em Promoção — Brasil
 
+> [!IMPORTANT]
+> Esse site foi feito para procurar livros que minha namorada gosta.
+
 Vitrine web de página única (`index.html`) para acompanhar livros em promoção baseados nos seus autores e séries favoritos.
 
 ## Estrutura do Projeto
