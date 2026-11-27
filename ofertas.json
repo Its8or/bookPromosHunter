@@ -1,0 +1,194 @@
+{
+  "atualizadoEm": "2026-11-27T08:00:00-03:00",
+  "itens": [
+    {
+      "t": "A Hipótese do Amor",
+      "a": "Ali Hazelwood",
+      "c": "Romance",
+      "p": 34.90,
+      "o": 59.90,
+      "n": true,
+      "w": true
+    },
+    {
+      "t": "Noiva",
+      "a": "Ali Hazelwood",
+      "c": "Romance",
+      "p": 39.90,
+      "o": 64.90,
+      "n": true,
+      "w": true
+    },
+    {
+      "t": "Leitura de Verão",
+      "a": "Emily Henry",
+      "c": "Romance",
+      "p": 32.50,
+      "o": 54.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Lugar Feliz",
+      "a": "Emily Henry",
+      "c": "Romance",
+      "p": 35.90,
+      "o": 59.90,
+      "n": true,
+      "w": true
+    },
+    {
+      "t": "É Assim que Acaba",
+      "a": "Colleen Hoover",
+      "c": "Romance",
+      "p": 31.90,
+      "o": 59.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Procura-se um Marido",
+      "a": "Carina Rissi",
+      "c": "Romance",
+      "p": 36.90,
+      "o": 64.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Uma Farsa de Amor na Espanha",
+      "a": "Elena Armas",
+      "c": "Romance",
+      "p": 35.00,
+      "o": 59.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "A Empregada",
+      "a": "Freida McFadden",
+      "c": "Suspense",
+      "p": 33.90,
+      "o": 59.90,
+      "n": true,
+      "w": true
+    },
+    {
+      "t": "O Segredo da Empregada",
+      "a": "Freida McFadden",
+      "c": "Suspense",
+      "p": 36.90,
+      "o": 59.90,
+      "n": true,
+      "w": true
+    },
+    {
+      "t": "Jantar Secreto",
+      "a": "Raphael Montes",
+      "c": "Suspense",
+      "p": 37.90,
+      "o": 64.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Dias Perfeitos",
+      "a": "Raphael Montes",
+      "c": "Suspense",
+      "p": 34.90,
+      "o": 59.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Flores Partidas",
+      "a": "Karin Slaughter",
+      "c": "Suspense",
+      "p": 42.90,
+      "o": 79.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "A Hora da Estrela",
+      "a": "Clarice Lispector",
+      "c": "Literatura brasileira",
+      "p": 24.90,
+      "o": 44.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Perto do Coração Selvagem",
+      "a": "Clarice Lispector",
+      "c": "Literatura brasileira",
+      "p": 29.90,
+      "o": 54.90,
+      "n": true,
+      "w": true
+    },
+    {
+      "t": "A Vida Invisível de Addie LaRue",
+      "a": "V. E. Schwab",
+      "c": "Fantasia e YA",
+      "p": 44.90,
+      "o": 79.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Estilhaça-me",
+      "a": "Tahereh Mafi",
+      "c": "Fantasia e YA",
+      "p": 33.90,
+      "o": 59.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "The Kiss of Deception: Crônicas de Amor e Ódio",
+      "a": "Mary E. Pearson",
+      "c": "Fantasia e YA",
+      "p": 39.90,
+      "o": 69.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Powerless",
+      "a": "Lauren Roberts",
+      "c": "Fantasia e YA",
+      "p": 41.90,
+      "o": 69.90,
+      "n": true,
+      "w": true
+    },
+    {
+      "t": "Os Dois Morrem no Final",
+      "a": "Adam Silvera",
+      "c": "Fantasia e YA",
+      "p": 32.90,
+      "o": 59.90,
+      "n": false,
+      "w": true
+    },
+    {
+      "t": "Chainsaw Man Vol. 1",
+      "a": "Tatsuki Fujimoto",
+      "c": "Mangá",
+      "p": 24.90,
+      "o": 39.90,
+      "n": true,
+      "w": true
+    },
+    {
+      "t": "Battle Royale Vol. 1",
+      "a": "Koushun Takami",
+      "c": "Mangá",
+      "p": 49.90,
+      "o": 79.90,
+      "n": false,
+      "w": true
+    }
+  ]
+}
